@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "dev.workers.chavabydesign.chavasoiree.twa",
+        "sha256_cert_fingerprints": ["52:51:75:DC:F5:39:4C:DE:53:E4:9D:77:10:B8:14:83:25:A5:C5:6F:F0:FB:EC:24:02:60:88:71:53:B3:2C:D8"]
+      }
+    }]
